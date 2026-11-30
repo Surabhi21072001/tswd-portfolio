@@ -1,13 +1,14 @@
 | [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # Wireframes / storyboards
-> Using your sketches developed last week, further develop your story outline and relevant components visually through the use of wireframing / storyboards. Using your outline as a guide, include high-fidelity, individual draft data visualizations of the critical elements of your story you want to share with your reader. Note: you can build these elements out directly in Shorthand this week if you wish.  Reminder: this template is intended to help, but it doesn't substitute for reading through the full homework assignment!  The assignment page on Canvas includes many important details for completing Part II of the final project. 
 
-Text here!
+The initial storyboard followed a simple comparison structure: introduce the five U.S. gateways, compare their service from India, examine their onward service to Pittsburgh, and identify the strongest overall option. Following instructor feedback, I revised the structure to focus more specifically on CMU/Heinz students and the seasonal nature of their travel decisions.
+
+The final story progresses from the overall India-service comparison to the route network, the balance between the two legs of the journey, and a monthly explorer connected to the Heinz academic calendar. The final Shorthand implementation and the individual D3 visualizations linked below represent the high-fidelity versions of these concepts.
+
+<p><a href="https://carnegiemellon.shorthandstories.com/which-u-s-gateway-best-connects-india-to-pittsburgh/index.html" target="_blank" rel="noopener noreferrer"><strong>Read the published Shorthand story</strong></a></p>
 
 # User research
-
-**Status: Three interviews and instructor feedback are documented below.** Items in [square brackets] are details I still need to confirm.
 
 ## Research goal
 
@@ -35,7 +36,7 @@ I selected three representative participants who span different levels of famili
 - **Participant B:** International student in their 20s who has planned connecting travel through a U.S. gateway.
 - **Participant C:** CMU student in their 20s who is less familiar with U.S. gateway options.
 
-**[Add how participants were contacted and whether they agreed to have anonymized comments shared.]**
+Participants were recruited from my CMU student network based on their familiarity with international travel or U.S. connecting airports. Before each interview, I explained the purpose of the research and received their agreement to include anonymous, paraphrased findings. No names, contact details, or exact itineraries are included.
 
 ## Interview protocol
 
@@ -77,7 +78,7 @@ The feedback I received:
 
 ### Participant interview findings
 
-Findings from the three interviews. Participants are anonymous, and the comment for each is paraphrased rather than quoted verbatim.
+Findings from the three interviews. Participants are anonymous, and each paraphrased comment summarizes what the participant said rather than quoting them verbatim.
 
 #### Participant A
 
@@ -89,19 +90,21 @@ Findings from the three interviews. Participants are anonymous, and the comment 
 
 #### Participant B
 
-- **Background:** International graduate student in their 20s who has previously traveled through a U.S. gateway.
-- **Key observation:** Prioritized reliable onward service and simple connections over the highest number of India flights.
-- **Useful element:** The monthly gateway explorer and academic-calendar framing.
-- **Confusing or missing:** Did not immediately notice that the seasonal control could be changed.
-- **Comment (paraphrased):** Showing the university breaks helps explain when the comparison matters.
+- **Background:** International graduate student in their 20s who has experience planning travel through a U.S. gateway.
+- **Key observation:** Participant B understood the two flight-service measures individually but found the original balance visualization difficult to interpret. The participant wanted the recommendation to be communicated more directly.
+- **Useful element:** The revised connected-dot visualization made it easier to compare service from India with onward service to Pittsburgh.
+- **Confusing or missing:** The original visualization did not clearly show how the two measures contributed to the overall recommendation.
+- **Response:** Based on this feedback, I redesigned the balance graph as an interactive connected-dot plot, added clearer labels and annotations, and explicitly explained why Newark offers the strongest balance.
+- **Comment (paraphrased):** The Newark recommendation became easier to understand after the balance visualization and its explanation were revised.
 
 #### Participant C
 
-- **Background:** CMU student in their 20s with limited experience planning India–Pittsburgh travel.
-- **Key observation:** Could interpret the donut and route map, but needed additional explanation for the connected-dot balance visualization.
-- **Useful element:** The explicit Newark recommendation and concise summary.
-- **Confusing or missing:** Wanted fare and total travel-time information, while recognizing that consistent data may not be available.
-- **Comment (paraphrased):** The recommendation became clear once the story explained why Newark performs well on both sides.
+- **Background:** CMU student in their 20s with limited experience planning travel between India and Pittsburgh.
+- **Key observation:** Participant C considered airfare an important factor when selecting a gateway and wanted fare information included alongside flight frequency.
+- **Useful element:** The gateway comparisons helped narrow the available connection options before considering price.
+- **Confusing or missing:** The story did not include comparable airfare information for each gateway.
+- **Response:** Fare data was not added because prices vary by travel date, booking date, airline, baggage rules, and itinerary. Obtaining a consistent and defensible fare dataset for all five gateways was outside the scope of this project.
+- **Comment (paraphrased):** Fare information would make the tool more useful when making a final booking decision.
 
 ### Responses by question
 
@@ -109,31 +112,32 @@ Findings from the three interviews. Participants are anonymous, and the comment 
 
 | Question | Participant A | Participant B | Participant C |
 |----------|---------------|---------------|---------------|
-| 1. How they usually choose a connecting airport | Schedule and total journey time | Connection reliability and frequency | Fare and simple itinerary |
-| 2. Factors that matter most | Travel time and frequency | Reliability and onward service | Cost and ease of connection |
-| 3. Is it clear what is being compared? | Mostly clear | Clear after reading the metric explanation | Needed more explanation initially |
-| 4. What "strongest balance" means | Strong service from India and to Pittsburgh | Neither part of the journey is a major weakness | A practical compromise across both flight segments |
-| 5. Which gateway they would select | Newark | Newark | Newark after reading the explanation |
-| 6. Is Newark's recommendation clear? | Yes, after the interpretive annotation | Yes | Only after the explicit explanation was added |
-| 7. Monthly or seasonal controls | Used unaided | Initially overlooked the control | Used it after a short instruction |
-| 8. Is the academic-calendar context useful? | Very useful | Useful for planning holiday travel | Helpful but secondary to fare |
-| 9. Easiest and most difficult visualization | Route map easiest; connected-dot plot hardest | Monthly explorer easiest; donut least useful | Donut easiest; balance plot hardest |
-| 10. Missing information | Total itinerary duration | Reliability or disruption information | Fares |
-| 11. Most important change | Explain the balance calculation | Make seasonal controls more prominent | Add travel time or fare data if defensible |
+| 1. How they choose a connecting airport | Schedule and total journey time | Connection reliability and onward service | Fare, followed by total travel time and connection simplicity |
+| 2. Factors that matter most | Travel time and frequency | Onward frequency and connection simplicity | Fare, itinerary duration, and ease of connection |
+| 3. Clarity of the comparison | Mostly clear | Individual measures were clear, but their relationship was initially difficult to interpret | The flight-service comparison was clear, but it did not represent price |
+| 4. What "strongest balance" means | Strong service from India and to Pittsburgh | A gateway that performs well on both parts of the journey | A practical compromise between India service and Pittsburgh service |
+| 5. Which gateway they would select | Newark | Newark after reviewing the revised comparison | Newark appeared balanced, but fares would be compared before booking |
+| 6. Is Newark's recommendation clear? | Yes, after the interpretive annotation | Clear after the graph and explanation were revised | Clear based on flight frequency, although price was not represented |
+| 7. Monthly or seasonal controls | Used unaided | Could use the control without assistance | Used after a short instruction |
+| 8. Is the academic-calendar context useful? | Very useful | Useful for planning travel around university breaks | Helpful, but secondary to fare |
+| 9. Easiest and most difficult visualization | Route map easiest; connected-dot plot hardest | Route-flow map easiest; original balance graph most difficult | Route map easiest; making a final choice without fare data most difficult |
+| 10. Missing information | Total itinerary duration | Clearer explanation of the relationship between the two measures | Comparable airfare information |
+| 11. Most important change | Explain the balance calculation | Redesign and annotate the balance visualization | Add fare information if a reliable and consistent dataset becomes available |
+{: style="min-width: 760px;"}
 
 </div>
 
 ### Cross-participant themes
 
-- All three participants viewed onward Pittsburgh service as essential, rather than selecting a gateway using India traffic alone.
-- Two participants needed a clearer explanation of "strongest balance."
-- Seasonal and CMU-calendar context made the comparison more relevant.
-- Fare, duration, and reliability were desired, but should only be added using consistent and defensible sources.
+- Onward Pittsburgh service affected how participants evaluated the gateways; India flight volume alone was not sufficient for making the decision.
+- The research showed the importance of explaining how the two flight-service measures relate to the final recommendation.
+- Seasonal and CMU-calendar context made the comparison more relevant to student travel planning.
+- Practical booking factors such as fare, duration, and reliability were requested, but should only be added using consistent and defensible data.
 
 ### What participants found useful, and what was confusing
 
-- **Useful:** The route-flow map (A), the monthly explorer and academic-calendar framing (B), and the explicit Newark recommendation with a concise summary (C).
-- **Confusing or missing:** How the two measures are balanced (A), the seasonal control being easy to overlook (B), and the connected-dot plot plus fare and travel-time information (C).
+- **Useful:** Participant A found the route-flow map helpful for understanding the onward Pittsburgh connection. Participant B found the revised connected-dot comparison easier to interpret. Participant C found the gateway comparisons useful for narrowing the options before considering price.
+- **Confusing or missing:** Participant A wanted a clearer explanation of how the two measures were balanced. Participant B found the original balance visualization difficult to interpret. Participant C wanted comparable fare information.
 
 ## Changes made in response
 
@@ -150,6 +154,7 @@ Changes are separated into those that respond to instructor feedback and those s
 | The "strongest balance" section needed to be more interpretive, and the story needed to explain more explicitly why Newark was recommended | Explain the reasoning instead of only showing the chart | Added a clearer explanation of why Newark provides the strongest balance. The story explains that Newark does not rank first on either individual leg. |
 | Additional datasets could help complete the story | Add fare, duration, or reliability data only from consistent, defensible sources | Not implemented. Listed under next steps. |
 | User research documentation should be placed on the GitHub portfolio page | Document the research here | This page. |
+{: style="min-width: 640px;"}
 
 </div>
 
@@ -159,8 +164,8 @@ Changes are separated into those that respond to instructor feedback and those s
 
 | Change implemented | Linked feedback |
 |--------------------|-----------------|
-| Added a connected-dot comparison and a route-flow map | [Confirm: instructor feedback, participant feedback, or my own design decision] |
-| Improved text readability and image attribution | [Confirm: instructor feedback, participant feedback, or my own design decision] |
+| Added an interactive connected-dot comparison and route-flow map | Participant B's difficulty interpreting the original balance comparison, together with instructor feedback requesting a more interpretive and explicit explanation |
+| Improved text readability and image attribution | My own design review after testing the story on desktop and mobile |
 
 </div>
 
@@ -170,17 +175,20 @@ Changes are separated into those that respond to instructor feedback and those s
 
 | Participant feedback | What it suggests | Status |
 |----------------------|------------------|--------|
-| Participants A and C wanted a clearer explanation of how the two measures are balanced, and of the connected-dot plot | Explain in plain language how balance is judged and annotate the plot | [Confirm: implemented or future work] |
-| Participant B did not notice the seasonal control | Make the seasonal control more prominent | [Confirm: implemented or future work] |
-| Participants wanted itinerary duration, fares, and reliability information | Add these only if consistent, defensible sources exist | Not implemented. See next steps. |
+| Participant B found the original balance comparison difficult to interpret and wanted the Newark recommendation explained more directly | Redesign the comparison and explain how India service and onward Pittsburgh service contribute to the recommendation | Implemented. I replaced the original graph with an interactive connected-dot comparison and added an explicit explanation of why Newark offers the strongest balance. |
+| Participant C wanted airfare information included in the gateway comparison | Add comparable fare information if a consistent and defensible dataset can be obtained | Future work. Not implemented, because fares are highly dynamic and obtaining a reliable route-level dataset was outside the scope of this project. |
+| Participant A wanted a clearer explanation of how the two flight-service measures were balanced | Explain the relationship between the two legs in plain language | Implemented. I strengthened the interpretive text accompanying the gateway-balance comparison. |
+{: style="min-width: 640px;"}
 
 </div>
 
 ## Limitations and next steps
 
-- The research used a small sample of three participants, so the results should be treated as directional rather than conclusive.
-- Future work could test the story with more CMU students.
-- Fare, itinerary duration, and reliability data could be incorporated if consistent, defensible sources become available.
+- The research used a small sample of three participants, so the findings should be treated as directional rather than conclusive.
+- Future research could test the story with a larger and more diverse group of CMU students.
+- Comparable fare data could strengthen the decision tool, but fares vary by booking date, travel date, airline, baggage rules, and itinerary.
+- Fare information should only be incorporated if a consistent, reproducible, and defensible dataset becomes available.
+- Itinerary duration and reliability could also be explored if appropriate data sources become available.
 
 ## Final project links
 
@@ -193,14 +201,14 @@ The interactive D3 visualizations used in the story, each hosted in this portfol
 - <a href="d3_balance_explorer/" target="_blank" rel="noopener noreferrer">Gateway balance (connected dot plot)</a>
 - <a href="d3_gateway_explorer/" target="_blank" rel="noopener noreferrer">CMU gateway explorer (India service by month)</a>
 
-# Moodboards / personas
-> If you did this optional part, include details here.  Otherwise remove this section
-
-Text here!
-
 ## References
-_List any references you used here._
+
+- U.S. Department of Transportation, Bureau of Transportation Statistics. *T-100 Segment (All Carriers), 2025.* Source of the India-to-gateway and gateway-to-Pittsburgh flight counts. Accessed November 18, 2026. <a href="https://transtats.bts.gov/Fields.asp?QO_fu146_anzr=Nv4+Pn44vr45&amp;gnoyr_VQ=FMG" target="_blank" rel="noopener noreferrer">https://transtats.bts.gov/Fields.asp?QO_fu146_anzr=Nv4+Pn44vr45&amp;gnoyr_VQ=FMG</a>
+- Heinz College, Carnegie Mellon University. *2026–27 academic calendar.* Source of the academic periods marked in the CMU gateway explorer.
+- us-atlas (version 3). *states-10m.json*, U.S. state boundary map data used in the Pittsburgh route map, served by jsDelivr. <a href="https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json" target="_blank" rel="noopener noreferrer">https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json</a>
+- D3.js (version 7) and topojson-client (version 3), JavaScript libraries used to build the visualizations, loaded from jsDelivr. <a href="https://cdn.jsdelivr.net/npm/d3@7" target="_blank" rel="noopener noreferrer">https://cdn.jsdelivr.net/npm/d3@7</a>; <a href="https://cdn.jsdelivr.net/npm/topojson-client@3" target="_blank" rel="noopener noreferrer">https://cdn.jsdelivr.net/npm/topojson-client@3</a>
+- Image credits for the Shorthand story: airplane-wing photograph, <a href="https://www.pexels.com/photo/6105983/" target="_blank" rel="noopener noreferrer">Pexels photo 6105983</a>; map photograph by Nejc Soklič, <a href="https://unsplash.com/photos/a-map-of-the-world-with-a-plane-flying-over-it-xO4k5GJI-Kw" target="_blank" rel="noopener noreferrer">Unsplash</a>; airport-terminal photograph, <a href="https://www.pexels.com/photo/39342503/" target="_blank" rel="noopener noreferrer">Pexels photo 39342503</a>.
 
 ## AI acknowledgements
-Used ChatGPT to help me frame the interview answers better
 
+AI tools (ChatGPT) were used to assist with organizing the project documentation, revising explanatory text, helping frame the wording of interview answers, troubleshooting portions of the D3 implementation, and identifying usability improvements. I reviewed and revised the generated material, verified the visualization behavior and links, and remained responsible for the final analysis, design decisions, and submitted work.
