@@ -1,10 +1,29 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [home page](https://surabhi21072001.github.io/tswd-portfolio/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # Wireframes / storyboards
 
 The initial storyboard followed a simple comparison structure: introduce the five U.S. gateways, compare their service from India, examine their onward service to Pittsburgh, and identify the strongest overall option. Following instructor feedback, I revised the structure to focus more specifically on CMU/Heinz students and the seasonal nature of their travel decisions.
 
 The final story progresses from the overall India-service comparison to the route network, the balance between the two legs of the journey, and a monthly explorer connected to the Heinz academic calendar. The final Shorthand implementation and the individual D3 visualizations linked below represent the high-fidelity versions of these concepts.
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2em; margin: 1.2em 0;">
+<figure style="margin: 0;">
+  <img src="images/final-project/india-service-gateway-comparison.png" alt="Donut chart titled 'How is India service distributed across the five gateways?' showing 2,899 scheduled departures: New York-JFK 1,028 (35.5%), San Francisco 804 (27.7%), Newark 727 (25.1%), Chicago-O'Hare 231 (8.0%), and Washington-Dulles 109 (3.8%)." style="width: 100%; height: auto; display: block; border: 1px solid #d0d7de; border-radius: 6px;" loading="lazy" />
+  <figcaption style="font-size: 0.9em; margin-top: 0.4em;">India-service comparison showing the relative volume of flights received by each gateway.</figcaption>
+</figure>
+<figure style="margin: 0;">
+  <img src="images/final-project/route-flow-map.png" alt="Map of the United States with curved routes from San Francisco, Chicago-O'Hare, Newark, New York-JFK, and Washington-Dulles to Pittsburgh. Line thickness shows departures, and a ranked list places Chicago-O'Hare first with 3,690 departures." style="width: 100%; height: auto; display: block; border: 1px solid #d0d7de; border-radius: 6px;" loading="lazy" />
+  <figcaption style="font-size: 0.9em; margin-top: 0.4em;">Route-flow concept showing onward connections from the five gateways to Pittsburgh.</figcaption>
+</figure>
+<figure style="margin: 0;">
+  <img src="images/final-project/connected-dot-gateway-balance.png" alt="Connected-dot chart titled 'Which gateway offers the strongest balance?' showing India service and Pittsburgh service scores from 0 to 100 for each gateway, with Newark scoring 71 and 61 and highlighted as having the strongest balance." style="width: 100%; height: auto; display: block; border: 1px solid #d0d7de; border-radius: 6px;" loading="lazy" />
+  <figcaption style="font-size: 0.9em; margin-top: 0.4em;">Revised connected-dot comparison showing the balance between India service and onward Pittsburgh service.</figcaption>
+</figure>
+<figure style="margin: 0;">
+  <img src="images/final-project/monthly-gateway-explorer.png" alt="Bar chart titled 'Which gateway is strongest during your CMU travel month?' for August, labeled Fall arrival, showing New York-JFK at 84 departures, San Francisco 64, Newark 62, Chicago-O'Hare 18, and Washington-Dulles 14." style="width: 100%; height: auto; display: block; border: 1px solid #d0d7de; border-radius: 6px;" loading="lazy" />
+  <figcaption style="font-size: 0.9em; margin-top: 0.4em;">Monthly gateway explorer incorporating Heinz College academic-calendar periods.</figcaption>
+</figure>
+</div>
 
 <p><a href="https://carnegiemellon.shorthandstories.com/which-u-s-gateway-best-connects-india-to-pittsburgh/index.html" target="_blank" rel="noopener noreferrer"><strong>Read the published Shorthand story</strong></a></p>
 
@@ -78,7 +97,9 @@ The feedback I received:
 
 ### Participant interview findings
 
-Findings from the three interviews. Participants are anonymous, and each paraphrased comment summarizes what the participant said rather than quoting them verbatim.
+Findings from the three interviews. Participants are anonymous.
+
+Interview responses were recorded as notes rather than verbatim transcripts; therefore, the comments below are presented as paraphrases rather than direct quotations.
 
 #### Participant A
 
@@ -92,10 +113,10 @@ Findings from the three interviews. Participants are anonymous, and each paraphr
 
 - **Background:** International graduate student in their 20s who has experience planning travel through a U.S. gateway.
 - **Key observation:** Participant B understood the two flight-service measures individually but found the original balance visualization difficult to interpret. The participant wanted the recommendation to be communicated more directly.
-- **Useful element:** The revised connected-dot visualization made it easier to compare service from India with onward service to Pittsburgh.
+- **Useful element:** The route-flow map helped the participant understand the onward Pittsburgh connection.
 - **Confusing or missing:** The original visualization did not clearly show how the two measures contributed to the overall recommendation.
-- **Response:** Based on this feedback, I redesigned the balance graph as an interactive connected-dot plot, added clearer labels and annotations, and explicitly explained why Newark offers the strongest balance.
-- **Comment (paraphrased):** The Newark recommendation became easier to understand after the balance visualization and its explanation were revised.
+- **Response:** Based on this feedback, I subsequently redesigned the balance graph as an interactive connected-dot plot, added clearer labels and annotations, and explicitly explained why Newark offers the strongest balance. This redesign was my own response to the feedback.
+- **Comment (paraphrased):** The original comparison needed a more direct explanation of how the two measures supported the Newark recommendation.
 
 #### Participant C
 
@@ -116,13 +137,13 @@ Findings from the three interviews. Participants are anonymous, and each paraphr
 | 2. Factors that matter most | Travel time and frequency | Onward frequency and connection simplicity | Fare, itinerary duration, and ease of connection |
 | 3. Clarity of the comparison | Mostly clear | Individual measures were clear, but their relationship was initially difficult to interpret | The flight-service comparison was clear, but it did not represent price |
 | 4. What "strongest balance" means | Strong service from India and to Pittsburgh | A gateway that performs well on both parts of the journey | A practical compromise between India service and Pittsburgh service |
-| 5. Which gateway they would select | Newark | Newark after reviewing the revised comparison | Newark appeared balanced, but fares would be compared before booking |
-| 6. Is Newark's recommendation clear? | Yes, after the interpretive annotation | Clear after the graph and explanation were revised | Clear based on flight frequency, although price was not represented |
+| 5. Which gateway they would select | Newark | Newark | Newark appeared balanced, but fares would be compared before booking |
+| 6. Is Newark's recommendation clear? | Yes, after the interpretive annotation | Needed a more direct explanation of how the two measures supported the recommendation | Clear based on flight frequency, although price was not represented |
 | 7. Monthly or seasonal controls | Used unaided | Could use the control without assistance | Used after a short instruction |
 | 8. Is the academic-calendar context useful? | Very useful | Useful for planning travel around university breaks | Helpful, but secondary to fare |
 | 9. Easiest and most difficult visualization | Route map easiest; connected-dot plot hardest | Route-flow map easiest; original balance graph most difficult | Route map easiest; making a final choice without fare data most difficult |
 | 10. Missing information | Total itinerary duration | Clearer explanation of the relationship between the two measures | Comparable airfare information |
-| 11. Most important change | Explain the balance calculation | Redesign and annotate the balance visualization | Add fare information if a reliable and consistent dataset becomes available |
+| 11. Most important change | Explain how the balance between the two flight-service measures is assessed. | Redesign and annotate the balance visualization | Add fare information if a reliable and consistent dataset becomes available |
 {: style="min-width: 760px;"}
 
 </div>
@@ -136,7 +157,7 @@ Findings from the three interviews. Participants are anonymous, and each paraphr
 
 ### What participants found useful, and what was confusing
 
-- **Useful:** Participant A found the route-flow map helpful for understanding the onward Pittsburgh connection. Participant B found the revised connected-dot comparison easier to interpret. Participant C found the gateway comparisons useful for narrowing the options before considering price.
+- **Useful:** Participant A found the route-flow map helpful for understanding the onward Pittsburgh connection. Participant B found the route-flow map useful and identified the need for a clearer balance comparison. Participant C found the gateway comparisons useful for narrowing the options before considering price.
 - **Confusing or missing:** Participant A wanted a clearer explanation of how the two measures were balanced. Participant B found the original balance visualization difficult to interpret. Participant C wanted comparable fare information.
 
 ## Changes made in response
@@ -204,11 +225,11 @@ The interactive D3 visualizations used in the story, each hosted in this portfol
 ## References
 
 - U.S. Department of Transportation, Bureau of Transportation Statistics. *T-100 Segment (All Carriers), 2025.* Source of the India-to-gateway and gateway-to-Pittsburgh flight counts. Accessed November 18, 2026. <a href="https://transtats.bts.gov/Fields.asp?QO_fu146_anzr=Nv4+Pn44vr45&amp;gnoyr_VQ=FMG" target="_blank" rel="noopener noreferrer">https://transtats.bts.gov/Fields.asp?QO_fu146_anzr=Nv4+Pn44vr45&amp;gnoyr_VQ=FMG</a>
-- Heinz College, Carnegie Mellon University. *2026–27 academic calendar.* Source of the academic periods marked in the CMU gateway explorer.
+- Carnegie Mellon University, Heinz College. *2026–27 academic calendar.* Supplied the academic periods used in the monthly gateway explorer.
 - us-atlas (version 3). *states-10m.json*, U.S. state boundary map data used in the Pittsburgh route map, served by jsDelivr. <a href="https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json" target="_blank" rel="noopener noreferrer">https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json</a>
 - D3.js (version 7) and topojson-client (version 3), JavaScript libraries used to build the visualizations, loaded from jsDelivr. <a href="https://cdn.jsdelivr.net/npm/d3@7" target="_blank" rel="noopener noreferrer">https://cdn.jsdelivr.net/npm/d3@7</a>; <a href="https://cdn.jsdelivr.net/npm/topojson-client@3" target="_blank" rel="noopener noreferrer">https://cdn.jsdelivr.net/npm/topojson-client@3</a>
 - Image credits for the Shorthand story: airplane-wing photograph, <a href="https://www.pexels.com/photo/6105983/" target="_blank" rel="noopener noreferrer">Pexels photo 6105983</a>; map photograph by Nejc Soklič, <a href="https://unsplash.com/photos/a-map-of-the-world-with-a-plane-flying-over-it-xO4k5GJI-Kw" target="_blank" rel="noopener noreferrer">Unsplash</a>; airport-terminal photograph, <a href="https://www.pexels.com/photo/39342503/" target="_blank" rel="noopener noreferrer">Pexels photo 39342503</a>.
 
 ## AI acknowledgements
 
-AI tools (ChatGPT) were used to assist with organizing the project documentation, revising explanatory text, helping frame the wording of interview answers, troubleshooting portions of the D3 implementation, and identifying usability improvements. I reviewed and revised the generated material, verified the visualization behavior and links, and remained responsible for the final analysis, design decisions, and submitted work.
+AI tools (ChatGPT) were used to help organize and edit anonymized interview notes, revise explanatory text, troubleshoot portions of the D3 implementation, and identify usability improvements. I reviewed and revised the generated material, verified the visualization behavior and links, and remained responsible for the research findings, analysis, design decisions, and final submission.
