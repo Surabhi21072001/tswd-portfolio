@@ -44,7 +44,7 @@ This section grows as I complete coursework. Links lead to the relevant pages; w
 
 - [Final Project — Part I: Which U.S. Gateway Best Connects India to Pittsburgh?](./final_project_surabhi.html) — project outline, data plan, and Tableau prototypes. *Completed.*
 - [Final Project — Part II: Sketches, Wireframes, and User Feedback](final-project-part-two) — *Completed.*
-- [Final Project — Part III: Final Data Story and Presentation](final-project-part-three) — *In Progress.*
+- [Final Project — Part III: Final Data Story and Presentation](./final-project-part-three.html) — *Completed.*
 
 ## Course Progress
 
@@ -59,7 +59,7 @@ This section grows as I complete coursework. Links lead to the relevant pages; w
 | Workshop — Practicing Persuasion | Two honest redesigns of a misleading stock chart | Completed | [View](./workshop-week-5.html) |
 | Final Project — Part I | Proposal and data | Completed | [View](./final_project_surabhi.html) |
 | Final Project — Part II | Sketches, wireframes, and user feedback | Completed | [View](final-project-part-two) |
-| Final Project — Part III | Final data story and presentation | In Progress | [View](final-project-part-three) |
+| Final Project — Part III | Final data story and presentation | Completed | [View](./final-project-part-three.html) |
 
 ## AI Acknowledgements
 
