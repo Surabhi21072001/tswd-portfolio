@@ -37,7 +37,7 @@ This section grows as I complete coursework. Links lead to the relevant pages; i
 ### Workshops and Sketching Exercises
 
 - [Week 1 — Controlling Color](workshop-week-1) — *Coming Soon.*
-- [Week 2 — Crafting for Clarity](workshop-week-2) — *Coming Soon.*
+- [Week 2 — Crafting for Clarity](./workshop-week-2.html) — A redesign of a house-price-to-income chart that adds context, direct labels, and clear units so the comparison is easier to read. *Completed.*
 - [Week 4 — Choosing Chart Types](workshop-week-4) — *Coming Soon.*
 - [Week 5 — Practicing Persuasion](workshop-week-5) — *Coming Soon.*
 
@@ -56,7 +56,7 @@ This section grows as I complete coursework. Links lead to the relevant pages; i
 | Critique #1 | First visualization critique | Upcoming | [View](critique-1) |
 | Critique by Design | Critique, sketch, and redesign a visualization | Upcoming | [View](critique-by-design) |
 | Workshop — Week 1 | Controlling Color | Upcoming | [View](workshop-week-1) |
-| Workshop — Week 2 | Crafting for Clarity | Upcoming | [View](workshop-week-2) |
+| Workshop — Week 2 | Crafting for Clarity | Completed | [View](./workshop-week-2.html) |
 | Workshop — Week 4 | Choosing Chart Types | Upcoming | [View](workshop-week-4) |
 | Workshop — Week 5 | Practicing Persuasion | Upcoming | [View](workshop-week-5) |
 | Final Project — Part I | Proposal and data | In Progress | [View](final_project_surabhi) |
