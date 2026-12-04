@@ -1,4 +1,4 @@
-| [home page](./) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [home page](./) | [data viz examples](dataviz-examples) | [critique by design](./high-street-coffee-caffeine-redesign.html) | [final project I](./final_project_surabhi.html) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # Data Visualization Examples
 
@@ -85,14 +85,19 @@ Organisation for Economic Co-operation and Development. "Government Gross Debt."
 I used ChatGPT to help troubleshoot Tableau errors and warnings. I used an AI assistant (Kiro) to help embed the finished Tableau Public visualizations into this portfolio page. The analysis, data preparation, design decisions, and written interpretations are my own.
 
 <script type='text/javascript'>
+  // Size every Tableau embed, then load Tableau's script once so all embeds initialize together.
   var divElements = document.getElementsByClassName('tableauPlaceholder');
+  var lastViz = null;
   for (var i = 0; i < divElements.length; i++) {
     var divElement = divElements[i];
     var vizElement = divElement.getElementsByTagName('object')[0];
     vizElement.style.width = '100%';
     vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+    lastViz = vizElement;
+  }
+  if (lastViz) {
     var scriptElement = document.createElement('script');
     scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
-    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    lastViz.parentNode.insertBefore(scriptElement, lastViz);
   }
 </script>

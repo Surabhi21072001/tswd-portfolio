@@ -1,4 +1,4 @@
-| [home page](./) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) | [final project I (Surabhi)](final_project_surabhi) |
+| [home page](./) | [data viz examples](dataviz-examples) | [critique by design](./high-street-coffee-caffeine-redesign.html) | [final project I](./final_project_surabhi.html) | [final project II](final-project-part-two) | [final project III](final-project-part-three) | [final project I (Surabhi)](final_project_surabhi) |
 
 [&larr; Back to main portfolio](./#portfolio)
 
