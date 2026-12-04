@@ -38,8 +38,8 @@ This section grows as I complete coursework. Links lead to the relevant pages; i
 
 - [Week 1 — Controlling Color](./workshop-week-1.html) — An exploration of how color hierarchy, grouping, and emphasis can change the story communicated by the same data. *Completed.*
 - [Week 2 — Crafting for Clarity](./workshop-week-2.html) — A redesign of a house-price-to-income chart that adds context, direct labels, and clear units so the comparison is easier to read. *Completed.*
-- [Week 4 — Choosing Chart Types](workshop-week-4) — *Coming Soon.*
-- [Week 5 — Practicing Persuasion](workshop-week-5) — *Coming Soon.*
+- [Week 4 — Choosing Chart Types](./workshop-week-4.html) — An AI-assisted redesign of a long, unfocused chart into a ranked comparison of the countries with the highest and lowest paid-leave entitlements. *Completed.*
+- [Week 5 — Practicing Persuasion](./workshop-week-5.html) — A redesign of a misleading stock chart in two honest ways: one comparing actual share prices, the other comparing percentage growth from a shared starting point. *Completed.*
 
 ### Final Project
 
@@ -57,8 +57,8 @@ This section grows as I complete coursework. Links lead to the relevant pages; i
 | Critique by Design | Critique, sketch, and redesign a visualization | Upcoming | [View](critique-by-design) |
 | Workshop — Week 1 | Controlling Color | Completed | [View](./workshop-week-1.html) |
 | Workshop — Week 2 | Crafting for Clarity | Completed | [View](./workshop-week-2.html) |
-| Workshop — Week 4 | Choosing Chart Types | Upcoming | [View](workshop-week-4) |
-| Workshop — Week 5 | Practicing Persuasion | Upcoming | [View](workshop-week-5) |
+| Workshop — Week 4 | Choosing Chart Types | Completed | [View](./workshop-week-4.html) |
+| Workshop — Week 5 | Practicing Persuasion | Completed | [View](./workshop-week-5.html) |
 | Final Project — Part I | Proposal and data | In Progress | [View](final_project_surabhi) |
 | Final Project — Part II | Sketches, wireframes, and user feedback | Upcoming | [View](final-project-part-two) |
 | Final Project — Part III | Final data story and presentation | Upcoming | [View](final-project-part-three) |
