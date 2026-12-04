@@ -43,9 +43,8 @@ This section grows as I complete coursework. Links lead to the relevant pages; i
 
 ### Final Project
 
-- [Final Project Part I — Which U.S. Gateway Best Connects India to Pittsburgh?](final_project_surabhi) — project outline, data plan, and planned sketches. *In progress; sketches to be added.*
-- [Final Project — Part I: Proposal and Data](final-project-part-one) — *To Be Updated.*
-- [Final Project — Part II: Sketches, Wireframes, and User Feedback](final-project-part-two) — *To Be Updated.*
+- [Final Project — Part I: Which U.S. Gateway Best Connects India to Pittsburgh?](./final_project_surabhi.html) — project outline, data plan, and Tableau prototypes. *Completed.*
+- [Final Project — Part II: Sketches, Wireframes, and User Feedback](final-project-part-two) — *Completed.*
 - [Final Project — Part III: Final Data Story and Presentation](final-project-part-three) — *To Be Updated.*
 
 ## Course Progress
@@ -59,8 +58,8 @@ This section grows as I complete coursework. Links lead to the relevant pages; i
 | Workshop — Week 2 | Crafting for Clarity | Completed | [View](./workshop-week-2.html) |
 | Workshop — Week 4 | Choosing Chart Types | Completed | [View](./workshop-week-4.html) |
 | Workshop — Week 5 | Practicing Persuasion | Completed | [View](./workshop-week-5.html) |
-| Final Project — Part I | Proposal and data | In Progress | [View](final_project_surabhi) |
-| Final Project — Part II | Sketches, wireframes, and user feedback | Upcoming | [View](final-project-part-two) |
+| Final Project — Part I | Proposal and data | Completed | [View](./final_project_surabhi.html) |
+| Final Project — Part II | Sketches, wireframes, and user feedback | Completed | [View](final-project-part-two) |
 | Final Project — Part III | Final data story and presentation | Upcoming | [View](final-project-part-three) |
 
 *Status labels will be updated to "In Progress" and "Completed" only as each assignment is actually submitted.*
